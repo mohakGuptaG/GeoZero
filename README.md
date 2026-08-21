@@ -189,13 +189,6 @@ GeoZero/
 
 ---
 
-## Screenshots
-
-*Placeholders for user interface screenshots:*
-![GeoZero Dashboard](https://github.com/mohakGuptaG/GeoZero/raw/main/screenshots/dashboard_placeholder.png)
-
----
-
 ## Future Improvements
 - **Real-Time IoT Integration:** Support live telemetry from mining equipment.
 - **Blockchain for Carbon Credits:** Tokenize calculated carbon credits on-chain for secure verification and trading.
