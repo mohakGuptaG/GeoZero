@@ -1,0 +1,38 @@
+# Node.js dependencies and builds
+node_modules/
+dist/
+build/
+*.log
+
+# Python cache and environments
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+ENV/
+*.pkl
+# NOTE: Do NOT ignore the trained model files (model_co2.pkl, model_risk.pkl) if they are required to run the ML code.
+# The user wants to keep the ML components, so we will specifically unignore them!
+!backend/ml/*.pkl
+
+# Environment variables / secrets
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE and Editor configurations
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS-specific files
+.DS_Store
+Thumbs.db
